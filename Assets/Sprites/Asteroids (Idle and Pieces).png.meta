@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: e7964155d6bcc4e828bd29d7f8843e2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7092045357925636866
+    second: Asteroids (Idle and Pieces)_0
+  - first:
+      213: 8764022967038398576
+    second: Asteroids (Idle and Pieces)_1
+  - first:
+      213: 2786634338986269157
+    second: Asteroids (Idle and Pieces)_2
+  - first:
+      213: -6381849086676128354
+    second: Asteroids (Idle and Pieces)_3
+  - first:
+      213: -7954929632869759892
+    second: Asteroids (Idle and Pieces)_4
+  - first:
+      213: -1685535819853594793
+    second: Asteroids (Idle and Pieces)_5
+  - first:
+      213: -7142384610986273322
+    second: Asteroids (Idle and Pieces)_6
+  - first:
+      213: 2025872032753804971
+    second: Asteroids (Idle and Pieces)_7
+  - first:
+      213: 4261020758489029338
+    second: Asteroids (Idle and Pieces)_8
+  - first:
+      213: 1259743872995351766
+    second: Asteroids (Idle and Pieces)_9
+  - first:
+      213: 5554251835606831841
+    second: Asteroids (Idle and Pieces)_10
+  - first:
+      213: -7825395739815410553
+    second: Asteroids (Idle and Pieces)_11
+  - first:
+      213: -802677803276902197
+    second: Asteroids (Idle and Pieces)_12
+  - first:
+      213: 6928153022243264108
+    second: Asteroids (Idle and Pieces)_13
+  - first:
+      213: 8653088597581202869
+    second: Asteroids (Idle and Pieces)_14
+  - first:
+      213: -2279900982908842930
+    second: Asteroids (Idle and Pieces)_15
+  - first:
+      213: 757121771197379921
+    second: Asteroids (Idle and Pieces)_16
+  - first:
+      213: 6480639829329691761
+    second: Asteroids (Idle and Pieces)_17
+  - first:
+      213: 2083237526609441808
+    second: Asteroids (Idle and Pieces)_18
+  - first:
+      213: -6402796481024285292
+    second: Asteroids (Idle and Pieces)_19
+  - first:
+      213: 4064843877413384811
+    second: Asteroids (Idle and Pieces)_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 99
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef462ed725ef39d90800000000000000
+      internalID: -7092045357925636866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 105
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07050b9647010a970800000000000000
+      internalID: 8764022967038398576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 126
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e99e26ca2d1ca620800000000000000
+      internalID: 2786634338986269157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_3
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 94
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9da482711e1f67a0800000000000000
+      internalID: -6381849086676128354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 123
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64c19b55a96a9190800000000000000
+      internalID: -7954929632869759892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 90
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ffd692a16cb98e0800000000000000
+      internalID: -1685535819853594793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 102
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d552fcc90721ec90800000000000000
+      internalID: -7142384610986273322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_7
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 95
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba660b851e75d1c10800000000000000
+      internalID: 2025872032753804971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_8
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 91
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adadd42ddcf222b30800000000000000
+      internalID: 4261020758489029338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 10
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcdcd9c0628b7110800000000000000
+      internalID: 1259743872995351766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 42
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e21866ed9aa41d40800000000000000
+      internalID: 5554251835606831841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_11
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 52
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784827d090c966390800000000000000
+      internalID: -7825395739815410553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_12
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 18
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e69a6ac05cd4f0800000000000000
+      internalID: -802677803276902197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_13
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 40
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66db50877eb52060800000000000000
+      internalID: 6928153022243264108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 39
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b58fc4cb32f51870800000000000000
+      internalID: 8653088597581202869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_15
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 5
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c87aea22a2c50e0800000000000000
+      internalID: -2279900982908842930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 30
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1553fef4d36d18a00800000000000000
+      internalID: 757121771197379921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_17
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 28
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174c170c69bdfe950800000000000000
+      internalID: 6480639829329691761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_18
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 21
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014b1543e7529ec10800000000000000
+      internalID: 2083237526609441808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_19
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 16
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4952d632682b427a0800000000000000
+      internalID: -6402796481024285292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Asteroids (Idle and Pieces)_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6275a458f9396830800000000000000
+      internalID: 4064843877413384811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Asteroids (Idle and Pieces)_0: -7092045357925636866
+      Asteroids (Idle and Pieces)_1: 8764022967038398576
+      Asteroids (Idle and Pieces)_10: 5554251835606831841
+      Asteroids (Idle and Pieces)_11: -7825395739815410553
+      Asteroids (Idle and Pieces)_12: -802677803276902197
+      Asteroids (Idle and Pieces)_13: 6928153022243264108
+      Asteroids (Idle and Pieces)_14: 8653088597581202869
+      Asteroids (Idle and Pieces)_15: -2279900982908842930
+      Asteroids (Idle and Pieces)_16: 757121771197379921
+      Asteroids (Idle and Pieces)_17: 6480639829329691761
+      Asteroids (Idle and Pieces)_18: 2083237526609441808
+      Asteroids (Idle and Pieces)_19: -6402796481024285292
+      Asteroids (Idle and Pieces)_2: 2786634338986269157
+      Asteroids (Idle and Pieces)_20: 4064843877413384811
+      Asteroids (Idle and Pieces)_3: -6381849086676128354
+      Asteroids (Idle and Pieces)_4: -7954929632869759892
+      Asteroids (Idle and Pieces)_5: -1685535819853594793
+      Asteroids (Idle and Pieces)_6: -7142384610986273322
+      Asteroids (Idle and Pieces)_7: 2025872032753804971
+      Asteroids (Idle and Pieces)_8: 4261020758489029338
+      Asteroids (Idle and Pieces)_9: 1259743872995351766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
